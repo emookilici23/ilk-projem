@@ -1,0 +1,1 @@
+Bu hep burada kalacak.
