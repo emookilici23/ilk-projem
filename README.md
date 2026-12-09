@@ -1,1 +1,1 @@
-Bu hep burada kalacak./
+Bu hep burada kalacak.//
